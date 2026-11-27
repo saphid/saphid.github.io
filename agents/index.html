@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="AI-agent tooling by Alex Southwell." />
+  <meta name="description" content="AI-agent tooling and infrastructure by Alex Southwell." />
   <title>AI Agent Tools / Alex Southwell</title>
   <link rel="stylesheet" href="/styles.css" />
   <script src="/theme.js"></script>
@@ -13,13 +13,22 @@
   <div class="shell"><div class="wrap"><main>
     <div class="topbar"><a class="back-link" href="/">← home</a><button class="theme-button" data-theme-toggle type="button">theme</button></div>
     <p class="kicker">Agent tools</p>
-    <h1>Make agent work visible, local, and recoverable.</h1>
-    <p class="lede">The invariant: long-running agent work needs observable state, narrow tools, and a way back to the evidence. Most of my tooling sits around that loop.</p>
+    <h1>Make agent work event-driven, visible, and recoverable.</h1>
+    <p class="lede">The invariant: long-running agent work needs observable state, zero-token waiting, narrow tools, and a way back to the evidence. Most of my tooling sits around that loop.</p>
 
     <div class="card-list">
+      <a class="resource-card" href="https://bugler.dev"><span class="resource-title">Bugler</span><span class="resource-subtitle">Storage-neutral webhook event relay that wakes AI agents through filtered long-poll, SSE, or signed push — zero polling, zero tokens while idle.</span></a>
+      <a class="resource-card" href="https://github.com/saphid/grok-bots-raycast"><span class="resource-title">Grok Bots for Raycast</span><span class="resource-subtitle">Native macOS Raycast extension for hosted Grok Bots with local credential setup, explicit sends, and delivery receipts.</span></a>
+      <a class="resource-card" href="https://github.com/saphid/secret-drop"><span class="resource-title">secret-drop</span><span class="resource-subtitle">End-to-end-encrypted paste page for moving API keys and tokens from phone to machine over Tailscale or a self-hosted relay. Includes an agent skill.</span></a>
+      <a class="resource-card" href="https://github.com/saphid/explain-skill"><span class="resource-title">Explain</span><span class="resource-subtitle">Agent skills that turn diffs, PRs, and systems into blueprint-style interactive HTML explainers with primers, hover glossaries, and ungraded quizzes.</span></a>
+      <a class="resource-card" href="https://github.com/saphid/skill-evals"><span class="resource-title">Skill Evals</span><span class="resource-subtitle">Build and compare behavioral evals for Claude Code skills across models and harnesses.</span></a>
+      <a class="resource-card" href="https://github.com/saphid/codex-usage-profiler"><span class="resource-title">Codex Usage Profiler</span><span class="resource-subtitle">Local, read-only profiler for Codex session logs, rate-card cost estimates, and review-candidate patterns.</span></a>
+      <a class="resource-card" href="https://github.com/saphid/TokenBar"><span class="resource-title">TokenBar</span><span class="resource-subtitle">Native macOS menu bar app for tracking AI token usage and spend across Cursor, Claude Code, OpenAI, Copilot, and more.</span></a>
+      <a class="resource-card" href="https://github.com/pingdotgg/t3code"><span class="resource-title">T3 Code (Open-Source Contributor)</span><span class="resource-subtitle">470+ merged PRs across web, desktop, mobile, server, speech, and performance/reliability.</span></a>
       <a class="resource-card" href="https://github.com/saphid/raycast-pi"><span class="resource-title">Raycast Pi</span><span class="resource-subtitle">Command-palette access to Pi prompts, sessions, project launch, selected-text transforms, and local resource browsing.</span></a>
       <a class="resource-card" href="https://github.com/saphid/session-review"><span class="resource-title">Session Review</span><span class="resource-subtitle">SQLite/FTS backed review of Pi, Claude Code, Codex, and Cursor session logs with grouping and transcript views.</span></a>
       <a class="resource-card" href="https://github.com/saphid/pi-opentelemetry"><span class="resource-title">Pi OpenTelemetry</span><span class="resource-subtitle">Trace context, metrics, diagnostics commands, and privacy-first payload capture for coding-agent runs.</span></a>
+      <a class="resource-card" href="https://github.com/saphid/Build-Skill"><span class="resource-title">Build Skill</span><span class="resource-subtitle">Lightweight /build workflow package for Pi with worktree coders, blocker-only review, and merge gates.</span></a>
       <a class="resource-card" href="https://github.com/saphid/sticky-prompt-header"><span class="resource-title">Sticky Prompt Header</span><span class="resource-subtitle">A small Pi extension that pins the active prompt in the terminal so the task stays visible.</span></a>
       <a class="resource-card" href="https://github.com/saphid/svgl-skill"><span class="resource-title">SVGL Skill</span><span class="resource-subtitle">An intentionally tiny exact-match skill: find the brand, choose one route, write one SVG.</span></a>
     </div>

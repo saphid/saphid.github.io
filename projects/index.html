@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Projects by Alex Southwell." />
+  <meta name="description" content="Projects and open-source contributions by Alex Southwell." />
   <title>Projects / Alex Southwell</title>
   <link rel="stylesheet" href="/styles.css" />
   <script src="/theme.js"></script>
@@ -13,20 +13,54 @@
   <div class="shell"><div class="wrap"><main>
     <div class="topbar"><a class="back-link" href="/">← home</a><button class="theme-button" data-theme-toggle type="button">theme</button></div>
     <p class="kicker">Project index</p>
-    <h1>Small tools, home systems, and agent experiments.</h1>
-    <p class="lede">A public-facing map of the work. Some projects are public; some are private because they touch home infrastructure, personal data, or experimental agent workflows.</p>
+    <h1>Hardware tools, agent infrastructure, and small useful apps.</h1>
+    <p class="lede">A public-facing map of the work. Everything in the first four sections is public; the last section stays private because it touches home infrastructure or personal data.</p>
 
     <section class="sheet">
-      <h2>Public projects</h2>
+      <h2>Steam Frame &amp; Gaming</h2>
       <div class="grid two">
+        <div class="project"><h3><a href="https://github.com/saphid/frame-control">Frame Control</a></h3><p>Companion app for Valve's Steam Frame on macOS, Windows, Linux, and iPhone (<a href="https://framecontrol.fun">framecontrol.fun</a>).</p></div>
+        <div class="project"><h3><a href="https://github.com/saphid/chromium-webxr-steam-frame">Chromium WebXR for Steam Frame</a></h3><p>Build script, SteamVR OpenXR fix, and Steam library installer for immersive WebXR on the Steam Frame.</p></div>
+        <div class="project"><h3><a href="https://github.com/saphid/loadout">Loadout</a></h3><p>Build your game setup on your phone, type a 6-digit code at any LAN or tournament PC, convert DPI, play, and reset cleanly.</p></div>
+      </div>
+
+      <h2>AI Agent &amp; Developer Tools</h2>
+      <div class="grid two">
+        <div class="project"><h3><a href="https://github.com/saphid/bugler">Bugler</a></h3><p>Webhook event relay that wakes AI agents over long-poll, SSE, or signed push with zero idle tokens (<a href="https://bugler.dev">bugler.dev</a>).</p></div>
+        <div class="project"><h3><a href="https://github.com/saphid/grok-bots-raycast">Grok Bots for Raycast</a></h3><p>Native macOS Raycast extension for hosted Grok Bots with local setup, explicit sends, and delivery receipts.</p></div>
+        <div class="project"><h3><a href="https://github.com/saphid/secret-drop">secret-drop</a></h3><p>End-to-end-encrypted paste page for moving secrets from phone to machine over Tailscale or your own relay.</p></div>
+        <div class="project"><h3><a href="https://github.com/saphid/explain-skill">Explain</a></h3><p>Agent skills that turn diffs, PRs, and systems into blueprint-style interactive HTML explainers with primers, glossaries, and quizzes.</p></div>
+        <div class="project"><h3><a href="https://github.com/saphid/skill-evals">Skill Evals</a></h3><p>Build and compare behavioral evals for Claude Code skills across models and harnesses.</p></div>
+        <div class="project"><h3><a href="https://github.com/saphid/codex-usage-profiler">Codex Usage Profiler</a></h3><p>Local, read-only profiler for Codex session usage, rate-card cost estimates, and review-candidate patterns.</p></div>
+        <div class="project"><h3><a href="https://github.com/saphid/TokenBar">TokenBar</a></h3><p>Native macOS menu bar app for AI token usage and spend across Cursor, Claude Code, OpenAI, and Copilot.</p></div>
         <div class="project"><h3><a href="https://github.com/saphid/session-review">Session Review</a></h3><p>Local-first web app for reviewing AI coding-agent session logs.</p></div>
         <div class="project"><h3><a href="https://github.com/saphid/raycast-pi">Raycast Pi</a></h3><p>Raycast companion for Pi: ask, transform, launch projects, browse sessions, and inspect resources.</p></div>
-        <div class="project"><h3><a href="https://github.com/saphid/TokenBar">TokenBar</a></h3><p>Native macOS menu bar app for AI token usage and spend.</p></div>
         <div class="project"><h3><a href="https://github.com/saphid/pi-opentelemetry">Pi OpenTelemetry</a></h3><p>Tracing, metrics, diagnostics, and redacted payload capture for Pi sessions.</p></div>
         <div class="project"><h3><a href="https://github.com/saphid/sticky-prompt-header">Sticky Prompt Header</a></h3><p>Pi extension that keeps the latest prompt visible while terminal output scrolls.</p></div>
+        <div class="project"><h3><a href="https://github.com/saphid/svgl-skill">SVGL Skill</a></h3><p>Agent skill for exact-match SVG icon downloads from svgl.app.</p></div>
+      </div>
+
+      <h2>Web Apps, Archives &amp; Utilities</h2>
+      <div class="grid two">
+        <div class="project"><h3><a href="https://github.com/saphid/dimgithub">Links / Unsuck</a></h3><p>Themed, non-flashbang link previews for GitHub, YouTube, GitLab, npm, PyPI, and Wikipedia (<a href="https://dimgithub.com">dimgithub.com</a>).</p></div>
+        <div class="project"><h3><a href="https://github.com/saphid/tumblr-vault">Tumblr Vault</a></h3><p>Local-first Tumblr backup, quiet reader, and hybrid SQLite FTS5 + CLIP semantic image search.</p></div>
+        <div class="project"><h3><a href="https://github.com/saphid/bookmark-snapper">Bookmark Snapper</a></h3><p>Chrome extension and local app that screenshots X bookmarks the moment you save them (<a href="https://saphid.app/bookmark-snapper/">site</a>).</p></div>
+        <div class="project"><h3><a href="https://github.com/saphid/open-amenities">Open Amenities</a></h3><p>Account-free map and list for public toilets and drinking water built on OpenStreetMap (<a href="https://open-amenities.saphid.workers.dev">pilot</a>).</p></div>
+        <div class="project"><h3><a href="https://quitshorts.com">Quit Shorts</a></h3><p>Static screenshot guide to disabling or limiting short-form video feeds across ten platforms.</p></div>
+        <div class="project"><h3><a href="https://github.com/saphid/mic-compare">Mic Compare</a></h3><p>Record from every microphone at once and flip between takes in sync (<a href="https://saphid.app/mic-compare">try it</a>).</p></div>
+        <div class="project"><h3><a href="https://github.com/saphid/trmnl-literary-clock">TRMNL Literary Clock</a></h3><p>Self-contained TRMNL e-ink clock recipe with 3,467 embedded book quotations.</p></div>
+        <div class="project"><h3><a href="https://github.com/saphid/airpods-pulse-mac">airpods-pulse-mac</a></h3><p>Auto-switches Mac AirPods to mic mode when a remote PulseAudio client records over SSH.</p></div>
         <div class="project"><h3><a href="https://github.com/saphid/slack-qmd-wiki">Slack QMD Wiki</a></h3><p>Slack downloader, QMD indexer, and local-first wiki workflow.</p></div>
         <div class="project"><h3><a href="https://github.com/saphid/kids-eat-free">Kids Eat Free Canberra</a></h3><p>Static directory of Canberra family meal deals with verification metadata.</p></div>
-        <div class="project"><h3><a href="https://github.com/saphid/svgl-skill">SVGL Skill</a></h3><p>Agent skill for exact-match SVG icon downloads from svgl.app.</p></div>
+        <div class="project"><h3><a href="https://github.com/saphid/awesome-programmatic-ttrpg">Awesome Programmatic TTRPG</a></h3><p>Curated list of open-source projects for programmable tabletop RPG software.</p></div>
+      </div>
+
+      <h2>Open-Source Contributions</h2>
+      <div class="grid two">
+        <div class="project"><h3><a href="https://github.com/pingdotgg/t3code">T3 Code</a></h3><p>470+ merged PRs across web, desktop, mobile, server, speech, and performance/reliability.</p></div>
+        <div class="project"><h3><a href="https://github.com/dreamwidth/dreamwidth">Dreamwidth</a></h3><p>99+ merged PRs modernising legacy UI, controllers, and account/community workflows.</p></div>
+        <div class="project"><h3><a href="https://github.com/moona3k/macparakeet">macparakeet</a> &amp; <a href="https://github.com/davis7dotsh/inlay">Inlay</a></h3><p>Local macOS dictation fixes: hotkey handling, model warming, login startup, and double-tap recording.</p></div>
+        <div class="project"><h3><a href="https://github.com/elripalda/RecompLauncher">RecompLauncher</a> &amp; <a href="https://github.com/varyform/nx-native-wrapper">nx-native-wrapper</a></h3><p>Launcher polish and QR-code device pairing for native game wrappers.</p></div>
       </div>
 
       <h2>Private / local work</h2>

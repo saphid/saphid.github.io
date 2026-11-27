@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Alex Southwell builds practical AI-agent tools, homelab infrastructure, and small useful apps from Sydney." />
+  <meta name="description" content="Alex Southwell builds Steam Frame tools, AI-agent infrastructure, local-first apps, and homelab systems from Sydney." />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Alex Southwell" />
   <meta property="og:title" content="Alex Southwell" />
-  <meta property="og:description" content="Practical AI-agent tools, homelab infrastructure, and small useful apps." />
+  <meta property="og:description" content="Steam Frame tools, AI-agent infrastructure, local-first apps, and homelab systems." />
   <meta name="twitter:card" content="summary" />
   <title>Alex Southwell</title>
   <link rel="stylesheet" href="/styles.css" />
@@ -25,13 +25,46 @@
 
         <h1>Alex Southwell</h1>
         <p class="lede">
-          <a class="brand-link" href="https://github.com/saphid">developer</a> building practical
-          <a class="brand-link" href="/agents/">AI-agent tools</a>,
-          <a class="brand-link" href="/homelab/">homelab infrastructure</a>, and small useful apps.
+          <a class="brand-link" href="https://github.com/saphid">systems &amp; software engineer</a> building
+          <a class="brand-link" href="https://framecontrol.fun">Steam Frame tools</a>,
+          <a class="brand-link" href="/agents/">AI-agent infrastructure</a>,
+          <a class="brand-link" href="/homelab/">homelab systems</a>, and small useful apps.
           based in Sydney.
         </p>
 
-        <h2>You might be looking for:</h2>
+        <h2>Recent highlights</h2>
+        <div class="card-list home-link-list">
+          <a class="resource-card" href="https://framecontrol.fun">
+            <span class="resource-title">Frame Control</span>
+            <span class="resource-subtitle">Free, open-source companion app for Valve's Steam Frame on macOS, Windows, Linux, and iPhone. View the headset, install games and Android apps, transfer files, and check status over SSH.</span>
+          </a>
+          <a class="resource-card" href="https://github.com/saphid/chromium-webxr-steam-frame">
+            <span class="resource-title">Chromium WebXR for Steam Frame</span>
+            <span class="resource-subtitle">Build recipe, SteamVR OpenXR fix, and Steam library installer that enables real immersive WebXR inside Chromium on the Steam Frame.</span>
+          </a>
+          <a class="resource-card" href="https://bugler.dev">
+            <span class="resource-title">Bugler</span>
+            <span class="resource-subtitle">Open-source webhook event relay that wakes AI agents via filtered long-poll, SSE, or signed push: zero polling, zero tokens while idle.</span>
+          </a>
+          <a class="resource-card" href="https://dimgithub.com">
+            <span class="resource-title">Links / Unsuck</span>
+            <span class="resource-subtitle">Themed, non-flashbang link preview cards for GitHub, YouTube, GitLab, npm, PyPI, and Wikipedia.</span>
+          </a>
+          <a class="resource-card" href="https://github.com/saphid/tumblr-vault">
+            <span class="resource-title">Tumblr Vault</span>
+            <span class="resource-subtitle">Local-first Tumblr backup, quiet reader, and hybrid SQLite FTS5 + CLIP semantic image search.</span>
+          </a>
+          <a class="resource-card" href="https://saphid.app/bookmark-snapper/">
+            <span class="resource-title">Bookmark Snapper</span>
+            <span class="resource-subtitle">Chrome extension and local app that screenshots tweets the moment you or your friends bookmark them on X.</span>
+          </a>
+          <a class="resource-card" href="https://quitshorts.com">
+            <span class="resource-title">Quit Shorts</span>
+            <span class="resource-subtitle">Clean, screenshot-backed guide to disabling or limiting short-form video feeds across ten platforms.</span>
+          </a>
+        </div>
+
+        <h2>Writing</h2>
         <div class="card-list home-link-list">
           <a class="resource-card" href="/cache-warming/">
             <span class="resource-title">Keep the cache warm</span>
@@ -41,25 +74,25 @@
             <span class="resource-title">What a GPU outlier actually means</span>
             <span class="resource-subtitle">Inside the release-by-release T3 Code graphics test: what it measures, how to read it, and where the number can lie.</span>
           </a>
+        </div>
+
+        <h2>More</h2>
+        <div class="card-list home-link-list">
+          <a class="resource-card" href="/projects/">
+            <span class="resource-title">Project Index</span>
+            <span class="resource-subtitle">Full map of public projects, open-source contributions (470+ merged PRs in T3 Code, 99+ in Dreamwidth), and local builds.</span>
+          </a>
           <a class="resource-card" href="/agents/">
             <span class="resource-title">AI Agent Tools</span>
-            <span class="resource-subtitle">Pi/Raycast tooling, session review, OpenTelemetry, browser-worker automation, sticky terminal context, and local agent workflows.</span>
+            <span class="resource-subtitle">Bugler, Grok Bots for Raycast, secret-drop, Explain, Skill Evals, Codex Usage Profiler, TokenBar, and Pi tooling.</span>
           </a>
           <a class="resource-card" href="/homelab/">
             <span class="resource-title">Homelab Notes</span>
             <span class="resource-subtitle">NurseDroid, Home Assistant, kitchen displays, Orange Pi monitoring, Frigate, local LLMs, and audit-first infrastructure notes.</span>
           </a>
-          <a class="resource-card" href="/projects/">
-            <span class="resource-title">Project Index</span>
-            <span class="resource-subtitle">Public projects, private experiments, family utilities, iOS companions, and local-first knowledge tools.</span>
-          </a>
           <a class="resource-card" href="/setup/">
             <span class="resource-title">My Setup</span>
-            <span class="resource-subtitle">The working stack: macOS, Pi, Raycast, local machines, browser workers, and the habits that keep agent work observable.</span>
-          </a>
-          <a class="resource-card" href="https://github.com/saphid/TokenBar">
-            <span class="resource-title">TokenBar</span>
-            <span class="resource-subtitle">A native macOS menu bar app for tracking AI tool token usage and cost.</span>
+            <span class="resource-subtitle">The working stack: macOS, Raycast, local machines, browser workers, and the habits that keep agent work observable.</span>
           </a>
           <a class="resource-card" href="/links/">
             <span class="resource-title">Links</span>
@@ -69,9 +102,10 @@
 
         <nav class="socials" aria-label="Social links">
           <a href="https://github.com/saphid">GitHub</a>
+          <a href="https://cv.saphid.app">CV</a>
           <a href="https://x.com/alexpsouthwell">X</a>
-          <a href="https://github.com/saphid/raycast-pi">Raycast Pi</a>
-          <a href="https://github.com/saphid/session-review">Session Review</a>
+          <a href="https://framecontrol.fun">Frame Control</a>
+          <a href="https://bugler.dev">Bugler</a>
         </nav>
       </main>
     </div>
