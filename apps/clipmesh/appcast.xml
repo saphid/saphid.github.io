@@ -6,6 +6,14 @@
     <description>ClipMesh for Mac updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.2.1</title>
+      <pubDate>Fri, 11 Dec 2026 04:30:38 GMT</pubDate>
+      <sparkle:version>202612110428</sparkle:version>
+      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://saphid.app/apps/clipmesh/download/ClipMesh-1.2.1-202612110428.dmg" length="4302521" type="application/octet-stream" sparkle:edSignature="lNW8cstV4hhwDT/fwr/iukcZkfYCfAH53DREn2EfxDmAJGzzvqlUJsUqNVdyAPfm4auAy7T/45EwW+LaP7guBw==" />
+    </item>
+    <item>
       <title>Version 1.2.0</title>
       <pubDate>Fri, 11 Dec 2026 03:51:40 GMT</pubDate>
       <sparkle:version>202612110347</sparkle:version>
