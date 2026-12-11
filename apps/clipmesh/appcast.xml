@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>ClipMesh</title>
+    <link>https://saphid.app/apps/clipmesh/appcast.xml</link>
+    <description>ClipMesh for Mac updates</description>
+    <language>en</language>
+    <item>
+      <title>Version 1.2.0</title>
+      <pubDate>Fri, 11 Dec 2026 03:51:40 GMT</pubDate>
+      <sparkle:version>202612110347</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://saphid.app/apps/clipmesh/download/ClipMesh-1.2.0-202612110347.dmg" length="4228393" type="application/octet-stream" sparkle:edSignature="zVoIQtEIWF9yzgkKQs5UzSj8dFgIlH1CpBU1A4OhpbyPRTpYOh0YKs/PKwDf7cPcOT//Jj9TjiF5mxv6x4TpCQ==" />
+    </item>
+  </channel>
+</rss>
