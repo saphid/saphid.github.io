@@ -6,16 +6,23 @@
 <h1>ClipMesh privacy policy</h1>
 <p>Effective 4 December 2026. Updated 11 December 2026. Developer: Alexander Southwell.</p>
 <h2>Data collection</h2>
-<p>The developer does not collect any data through ClipMesh and never receives your clipboard contents. The app has no accounts, advertising, analytics or tracking, and includes no third-party analytics or advertising SDKs. The Mac version downloaded from this website includes the open-source Sparkle framework, used only to check for and install updates.</p>
+<p>The developer does not collect any data through ClipMesh and never receives your clipboard contents. The app has no accounts, advertising, analytics or tracking, and includes no third-party analytics or advertising SDKs. The Mac version downloaded from this website includes the open-source Sparkle framework, used only to check for and install updates. You can turn off automatic update checks in ClipMesh Settings. Each check includes the app's version number.</p>
 <h2>Saved on your devices</h2>
-<p>Your clipboard history is stored only on your devices. On Mac, ClipMesh saves what you copy while it is running; you can pause capture from the menu bar at any time. By default, items that password managers mark as concealed or transient are never saved.</p>
+<p>Your clipboard history is stored on your devices. It leaves them only if you turn on sync. On Mac, ClipMesh saves what you copy while it is running; you can pause capture from the menu bar at any time. On iPhone, ClipMesh saves only what you add yourself, with the + button or the Share Sheet.</p>
+<p>By default, ClipMesh skips items that password managers mark as concealed or transient. On Mac it also skips anything copied from 1Password, Apple Passwords, Keychain Access, Bitwarden and KeePassXC. You can change this in Settings. Anything you send to ClipMesh with the Share Sheet is saved as you shared it.</p>
 <p>Text recognition in images and search run on your device.</p>
 <h2>Optional sync</h2>
-<p>Sync is optional. If you turn it on, your clips go only to destinations you configure: your own self-hosted sync hub over your private Tailscale network and, if enabled in a future version, your own private iCloud database. The developer does not operate a sync server.</p>
+<p>Sync is optional and stays off until you turn it on. You choose where your clips go:</p>
+<ul>
+<li>iCloud. Clips are kept in ClipMesh's space in your private iCloud database, which the developer cannot see. Apple stores and protects it like your other iCloud data; ClipMesh does not add its own end-to-end encryption.</li>
+<li>Your own sync hub, running on your own computer and reached over your private Tailscale network.</li>
+</ul>
+<p>When sync is on, ClipMesh sends the full contents of your clips (text, links and images), each clip's type, size and time, the app it came from, and your boards and pins. Turning on iCloud sync also uploads the history you already have. ClipMesh does not send your device's name. The developer does not operate a sync server.</p>
 <h2>Local MCP server on Mac</h2>
 <p>The Mac app's local MCP server uses a socket that only your macOS user account can access, so other users of the Mac cannot reach it. It only exposes boards you explicitly enable.</p>
 <h2>Your choices</h2>
-<p>You can delete any clip at any time. Deleting the app removes its local data.</p>
+<p>You can delete any clip at any time, and the delete also reaches your other devices and your sync hub. If iCloud sync is on, a copy of a deleted clip currently stays in your iCloud database; an update will remove it. Turning iCloud sync off stops new uploads but does not remove what is already there.</p>
+<p>On iPhone, deleting the app deletes its clips. On Mac, moving ClipMesh to the Trash leaves your history behind. To remove it, quit ClipMesh and delete the ClipMesh folder in ~/Library/Application Support.</p>
 <h2>Support</h2>
 <p>If you email support, the developer receives the information you choose to send and uses it to answer your request. Contact <a href="mailto:saphid@gmail.com">saphid@gmail.com</a> for support or privacy requests.</p>
 <h2>This website</h2>
