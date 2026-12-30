@@ -194,16 +194,26 @@
         svg.append(el("text", { x: X(even) - 6, y: T + 12, "text-anchor": "end", class: "strong" }, "break-even " + clock(even, true)));
       }
       // Crosshair at the chosen return time.
-      const s = Math.min(at, range);
-      svg.append(el("line", { x1: X(s), y1: T, x2: X(s), y2: B, class: "cross" }));
-      svg.append(el("circle", { cx: X(s), cy: Y(cold(s)), r: 5, class: "dotc" }));
-      svg.append(el("circle", { cx: X(s), cy: Y(warm(s)), r: 5, class: "dotw" }));
-      const pings = Math.floor(s / ping), diff = cold(s) - warm(s);
-      $("c-head").innerHTML =
-        `<span class="when">Back at ${clock(s, true)}, after ${dur(s)}</span>` +
-        `<span><span class="k">without</span><span class="v vc">${money(cold(s))}</span></span>` +
-        `<span><span class="k">with ${pings} ping${pings === 1 ? "" : "s"}</span><span class="v vw">${money(warm(s))}</span></span>` +
-        `<span><span class="k">${diff >= 0 ? "saves" : "costs"}</span><span class="v">${money(Math.abs(diff))}</span></span>`;
+      const cross = el("line", { y1: T, y2: B, class: "cross" });
+      const coldDot = el("circle", { r: 5, class: "dotc" });
+      const warmDot = el("circle", { r: 5, class: "dotw" });
+      svg.append(cross, coldDot, warmDot);
+      function updateSelection() {
+        const s = Math.min(at, range), x = X(s);
+        cross.setAttribute("x1", x);
+        cross.setAttribute("x2", x);
+        coldDot.setAttribute("cx", x);
+        coldDot.setAttribute("cy", Y(cold(s)));
+        warmDot.setAttribute("cx", x);
+        warmDot.setAttribute("cy", Y(warm(s)));
+        const pings = Math.floor(s / ping), diff = cold(s) - warm(s);
+        $("c-head").innerHTML =
+          `<span class="when">Back at ${clock(s, true)}, after ${dur(s)}</span>` +
+          `<span><span class="k">without</span><span class="v vc">${money(cold(s))}</span></span>` +
+          `<span><span class="k">with ${pings} ping${pings === 1 ? "" : "s"}</span><span class="v vw">${money(warm(s))}</span></span>` +
+          `<span><span class="k">${diff >= 0 ? "saves" : "costs"}</span><span class="v">${money(Math.abs(diff))}</span></span>`;
+      }
+      updateSelection();
       // Invisible hit area for hover and drag.
       const hit = el("rect", { x: L, y: T, width: R - L, height: B - T, fill: "transparent", style: "cursor: crosshair; touch-action: none" });
       const pick = (e) => {
@@ -211,7 +221,7 @@
         const x = (e.clientX - b.left) / b.width * W;
         at = Math.max(0, Math.min(range, (x - L) / (R - L) * range));
         at = Math.round(at / 300) * 300;
-        draw();
+        updateSelection();
       };
       hit.addEventListener("pointermove", pick);
       hit.addEventListener("pointerdown", pick);
